@@ -1,0 +1,4 @@
+2026-02-02T09:00:00 - START - main.py - excel=C:\stiven\pruebaRPA\clientes.xlsx
+2026-02-02T09:00:05 - INFO - Filtrados 12 clientes activos. Total: 12345.67
+2026-02-02T09:00:06 - INFO - Email enviado a: dest@empresa.com
+2026-02-02T09:00:06 - END - main.py - duration: 6s
